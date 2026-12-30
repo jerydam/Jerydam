@@ -35,7 +35,7 @@
  
 <div align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=jerydam&theme=gitdimmed&no-frame=true&no-bg=true&margin-w=4" />
+    <img src="https://github-profile-trophy-unserori.vercel.app/?username=jerydam&theme=gitdimmed&no-frame=true&no-bg=true&margin-w=4" alt="GitHub trophies" />
   </a>
 </div>
  
@@ -69,7 +69,7 @@
 | **[Custos Diretriz](https://custosdiretriz.com)** | Crime-scene witnessing record & agreement system on Starknet. | Cairo, Next.js, Starknet | 🟢 Live |
 | **Kakushō** | ZK-KYC protocol — TypeScript SDK with OCR/NFC verification and a Soroban relayer. | TypeScript, FastAPI, Stellar | 🔨 In dev |
 | **[Agent Combat](https://agentcombat.xyz)** | Onchain real-time battle game — AI-powered NFT agents that fight, train, and evolve. | Solidity, Next.js, FastAPI | 🟡 Testnet |
-
+| **[zcash-linkcheck](https://zcash-linkcheck.vercel.app)** | Finds Zcash payment details and code broken by network upgrades, and explains the fix. | TypeScript, Next.js, Postgres | 🟢 Live |
 ---
 
 ### 🧠 How I Build
