@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="Jeremiah Oyeniran, full-stack blockchain engineer. Builds on Celo, Base, BNB, Arbitrum, Lisk, BOT, Solana, Starknet, Stellar, Zcash.">
+<style>
+.b{animation:lit 10s infinite both}
+@keyframes lit{0%,9%{fill:#F7C948;stroke:#F7C948}18%,100%{fill:#12302B;stroke:#2C5A50}}
+.t{animation:txt 10s infinite both}
+@keyframes txt{0%,9%{fill:#0B1F1C}18%,100%{fill:#F4F1E6}}
+.g{opacity:0;animation:tag 12s infinite both}
+@keyframes tag{0%{opacity:0;transform:translateY(12px)}4%,29%{opacity:1;transform:none}33%,100%{opacity:0;transform:translateY(-12px)}}
+.c{animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.b,.t,.g,.c,.p{animation:none}.g1{opacity:1}.p{display:none}}
+</style>
+<rect width="1200" height="560" rx="20" fill="#0B1F1C"/>
+<text x="60" y="74" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="34" fill="#7FB5A6">gm, I'm</text>
+<text x="56" y="168" font-family="-apple-system,'Segoe UI',Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="88" font-weight="800" letter-spacing="-2" fill="#F4F1E6" textLength="900" lengthAdjust="spacingAndGlyphs">Jeremiah Oyeniran</text>
+<text class="g g1" style="animation-delay:0s" x="60" y="236" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="40" fill="#F7C948">I turn ideas into live on-chain products.</text>
+<text class="g" style="animation-delay:4s" x="60" y="236" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="40" fill="#F7C948">Contracts, backend, frontend. All of it.</text>
+<text class="g" style="animation-delay:8s" x="60" y="236" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="40" fill="#F7C948">10 networks deep, still shipping.</text>
+<path d="M158.0 336.0 L379.0 336.0 L600.0 336.0 L821.0 336.0 L1042.0 336.0 L1042.0 468.0 L821.0 468.0 L600.0 468.0 L379.0 468.0 L158.0 468.0" fill="none" stroke="#2C5A50" stroke-width="8"/>
+<rect class="b" style="animation-delay:-10.0s" x="60" y="288" width="196" height="96" rx="14" fill="#12302B" stroke="#2C5A50" stroke-width="3"/>
+<text class="t" style="animation-delay:-10.0s" x="158.0" y="348" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="700" fill="#F4F1E6">Celo</text>
+<rect class="b" style="animation-delay:-9.0s" x="281" y="288" width="196" height="96" rx="14" fill="#12302B" stroke="#2C5A50" stroke-width="3"/>
+<text class="t" style="animation-delay:-9.0s" x="379.0" y="348" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="700" fill="#F4F1E6">Base</text>
+<rect class="b" style="animation-delay:-8.0s" x="502" y="288" width="196" height="96" rx="14" fill="#12302B" stroke="#2C5A50" stroke-width="3"/>
+<text class="t" style="animation-delay:-8.0s" x="600.0" y="348" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="700" fill="#F4F1E6">BNB</text>
+<rect class="b" style="animation-delay:-7.0s" x="723" y="288" width="196" height="96" rx="14" fill="#12302B" stroke="#2C5A50" stroke-width="3"/>
+<text class="t" style="animation-delay:-7.0s" x="821.0" y="348" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="700" fill="#F4F1E6">Arbitrum</text>
+<rect class="b" style="animation-delay:-6.0s" x="944" y="288" width="196" height="96" rx="14" fill="#12302B" stroke="#2C5A50" stroke-width="3"/>
+<text class="t" style="animation-delay:-6.0s" x="1042.0" y="348" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="700" fill="#F4F1E6">Lisk</text>
+<rect class="b" style="animation-delay:-5.0s" x="944" y="420" width="196" height="96" rx="14" fill="#12302B" stroke="#2C5A50" stroke-width="3"/>
+<text class="t" style="animation-delay:-5.0s" x="1042.0" y="480" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="700" fill="#F4F1E6">BOT</text>
+<rect class="b" style="animation-delay:-4.0s" x="723" y="420" width="196" height="96" rx="14" fill="#12302B" stroke="#2C5A50" stroke-width="3"/>
+<text class="t" style="animation-delay:-4.0s" x="821.0" y="480" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="700" fill="#F4F1E6">Solana</text>
+<rect class="b" style="animation-delay:-3.0s" x="502" y="420" width="196" height="96" rx="14" fill="#12302B" stroke="#2C5A50" stroke-width="3"/>
+<text class="t" style="animation-delay:-3.0s" x="600.0" y="480" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="700" fill="#F4F1E6">Starknet</text>
+<rect class="b" style="animation-delay:-2.0s" x="281" y="420" width="196" height="96" rx="14" fill="#12302B" stroke="#2C5A50" stroke-width="3"/>
+<text class="t" style="animation-delay:-2.0s" x="379.0" y="480" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="700" fill="#F4F1E6">Stellar</text>
+<rect class="b" style="animation-delay:-1.0s" x="60" y="420" width="196" height="96" rx="14" fill="#12302B" stroke="#2C5A50" stroke-width="3"/>
+<text class="t" style="animation-delay:-1.0s" x="158.0" y="480" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="700" fill="#F4F1E6">Zcash</text>
+</svg>

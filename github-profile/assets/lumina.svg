@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" role="img" aria-label="Lumina: 5 networks. ERC-4337 smart wallet platform, built solo.">
+<style>.s{animation:sw 6s infinite}@keyframes sw{0%,55%{transform:translateX(-220px)}85%,100%{transform:translateX(700px)}}@media (prefers-reduced-motion:reduce){.s{display:none}}</style>
+<defs><clipPath id="c"><rect width="480" height="200" rx="16"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="480" height="200" fill="#8EC5FF"/>
+<path class="s" d="M0 0h70l-60 200h-70z" fill="#fff" opacity=".28"/></g>
+<text x="28" y="52" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="22" font-weight="700" fill="#0B1F1C">Lumina</text>
+<text x="26" y="118" font-family="-apple-system,'Segoe UI',Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="52" font-weight="800" letter-spacing="-1" fill="#0B1F1C">5 networks</text>
+<text x="28" y="166" font-family="-apple-system,'Segoe UI',Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="19" fill="#0B1F1C">ERC-4337 smart wallet platform, built solo</text></svg>
